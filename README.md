@@ -1,8 +1,6 @@
 Hi there, I'm Minh Tran Quang (he/him) 👋
 
-[Portfolio](https://mingtran.dev/) | [Email](mailto:tqminh2801@gmail.com) | [Phone](tel:+84979716628)
-
-I'm a Senior Frontend Developer based in Hanoi, Vietnam, with 6 years of experience building scalable web applications. All opinions are my own.
+I'm a Senior Frontend Developer based in Hanoi, Vietnam, with 7 years of experience building scalable web applications. All opinions are my own.
 
 I specialize in creating modern, performant frontend solutions using React, TypeScript, and various cutting-edge technologies. Over the years, I've worked across diverse industries including **Graphic Design**, **eCommerce**, **Healthcare**, and **AI**, delivering solutions that make a real impact.
 
@@ -36,9 +34,6 @@ MySQL, PostgreSQL, MongoDB, Redis
 - **Frontend:** ReactJS, AngularJS, NextJS, RemixJS
 - **Backend:** NestJS, Express.js, FastAPI
 - **Others:** OAuth2, RESTful APIs, WebSocket, D3.js, React Native, NumPy, PyTorch
-
-**Management & Leadership:**
-Strategic Thinking, Problem-Solving, Fast Learning, Adaptability
 
 ## Contact
 
